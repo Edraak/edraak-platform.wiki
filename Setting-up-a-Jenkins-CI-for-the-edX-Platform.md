@@ -1,4 +1,6 @@
-# Initial setup
+# Setting up Jenkins
+
+## Initial setup
 
 1. Install SSL, EC2, Load Balancer
 1. Install Jenkins on ubuntu machine from terminal
@@ -17,7 +19,7 @@
       1. check everything for the organization only, not anonymous
       1. Save
 
-# Setting up the cloud
+## Setting up the cloud
 1. Install Amazon EC2 plugin
 1. Restart server jenkinsurl/
 1. There is an error/ discard 
@@ -38,7 +40,7 @@
 1. give a name for the AMI
 1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
 
-# Setting up a github organization for project sources
+## Setting up a github organization for project sources
 1. Go to Manage Jenkins/ Configure System
 1. Add Github organization to project sources
 1. Owner: Edraak
@@ -47,7 +49,7 @@
       * Build origin branches
       * Build origin branches also filed as PRs	
 
-# AWS IAM Setup:
+## AWS IAM Setup:
 1. Create a policy for IAM AWS user to limit access to only one resource
 1. Policy should allow access to load balancer, ec2, ssl
 
