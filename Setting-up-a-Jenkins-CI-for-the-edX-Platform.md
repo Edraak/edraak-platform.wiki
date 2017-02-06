@@ -34,9 +34,9 @@
     1. Select option according to needs
     1. remote user: jenkins
     1. instance cap: 22
-  1. configure the security group
-  1. give a name for the AMI
-  1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
+1. configure the security group
+1. give a name for the AMI
+1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
 
 # Setting up a github organization for project sources
   1 - Go to Manage Jenkins/ Configure System
