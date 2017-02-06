@@ -48,27 +48,26 @@
       * Build origin branches also filed as PRs	
 
 # AWS IAM Setup:
-  1 - Create a policy for IAM AWS user to limit access to only one resource
-  2- Policy should allow access to load balancer, ec2, ssl
+1. Create a policy for IAM AWS user to limit access to only one resource
+1. Policy should allow access to load balancer, ec2, ssl
 
 ## Configure the organization
- - Create a new organization
- - Owner set to `Edraak`
- - Scan credentials to `edraak-bot`
- - Repository name pattern `.*jenkins.*`  # TOOD: Consider using something
+* Create a new organization
+* Owner set to `Edraak`
+* Scan credentials to `edraak-bot`
+* Repository name pattern `.*jenkins.*`  # TOOD: Consider using something
    like: `edx-platform` instead
- - Advanced: Include branches to `*`  # TODO: Consider setting it to master
- - Advanced: Check all build checkboxes  # TODO: Consider choosing a more reasonable option
- - Click save
- - Wait for the scan
+* Advanced: Include branches to `*`  # TODO: Consider setting it to master
+* Advanced: Check all build checkboxes  # TODO: Consider choosing a more reasonable option
+* Click save
+* Wait for the scan
 
 ## Configure GitHub webhooks
- - Go to the settings of each repository you'd like to test,
-   and add the following webhook: `https://build.edraakbeta.org/github-webhook/`
-   Choose `application/json` content-type (just in case)
-
- - Click on **Send me everything**
- - Save the hook
+* Go to the settings of each repository you'd like to test, and add the following webhook:     
+    `https://build.edraakbeta.org/github-webhook/`
+    Choose `application/json` content-type (just in case)
+* Click on **Send me everything**
+* Save the hook
 
 ## Profit!
 Code and make some profit!
