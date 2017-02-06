@@ -18,25 +18,25 @@
       1. Save
 
 # Setting up the cloud
- 1 - Install Amazon EC2 plugin
- 2 - Restart server jenkinsurl/restart
- 3 - There is an error/ discard it
- 4 - Manage jenkins/ Configure System:
-    - Add new cloud
-    - Fill in details:
-      - Create IAM user on AWS, and add policy read only, then
-      - Secret key from AWS EC2 IAM user
-      - Add to EC2 cloud
-      - Test connection until success
-      - Select region
-      - Edit policy in IAM
-    - Add AMI (on which you have configured the worker for jenkins) to cloud
-      - Select option according to needs
-      - remote user: jenkins
-      - instance cap: 22
- 5 - configure the security group
- 6 - give a name for the AMI
- 7 - **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
+1. Install Amazon EC2 plugin
+1. Restart server jenkinsurl/
+1. There is an error/ discard 
+1. Manage jenkins/ Configure System:
+  1. Add new cloud
+  1. Fill in details:
+    1. Create IAM user on AWS, and add policy read only, then
+    1. Secret key from AWS EC2 IAM user
+    1. Add to EC2 cloud
+    1. Test connection until success
+    1. Select region
+    1. Edit policy in IAM
+  1. Add AMI (on which you have configured the worker for jenkins) to cloud
+    1. Select option according to needs
+    1. remote user: jenkins
+    1. instance cap: 22
+  1. configure the security group
+  1. give a name for the AMI
+  1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
 
 # Setting up a github organization for project sources
   1 - Go to Manage Jenkins/ Configure System
