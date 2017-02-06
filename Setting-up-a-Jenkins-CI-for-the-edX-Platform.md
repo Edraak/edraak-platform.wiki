@@ -37,6 +37,7 @@
       - instance cap: 22
    5 - configure the security group
    6 - give a name for the AMI
+**Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
 
 # Setting up a github organization for project sources
   1 - Go to Manage Jenkins/ Configure System
@@ -72,5 +73,3 @@
 
 ## Profit!
 Code and make some profit!
-
-**Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
