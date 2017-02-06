@@ -1,22 +1,21 @@
 # Initial setup
 
-1 - Install SSL, EC2, Load Balancer
-2 - Install Jenkins on ubuntu machine from terminal
-3 - Complete installation on ui
-4 - Install Jenkins suggested plugins
-5 - Create credentials (Admin)
-6 - Install the following jenkins plugins:
-  - Github authentication plugins
-  - Blue Ocean Data
-7 - Configur github authentication from (Confgure Global Security):
-  - go to github organization, and create oauth application
-  - fill in client id and client secret
-  - section authorization:
-    - project based matrix authorization strategy
-    - Add organization in user
-    - check everything for the organization only, not anonymous
-    - Save
-
+1. Install SSL, EC2, Load Balancer
+1. Install Jenkins on ubuntu machine from terminal
+1. Complete installation on ui
+1. Install Jenkins suggested plugins
+1. Create credentials (Admin)
+1. Install the following jenkins plugins:
+   1. Github authentication plugins
+   1. Blue Ocean Data
+1. Configur github authentication from (Confgure Global Security):
+   1. go to github organization, and create oauth application
+   1. fill in client id and client secret
+   1. section 
+   1. project based matrix authorization 
+      1. Add organization in 
+      1. check everything for the organization only, not anonymous
+      1. Save
 
 # Setting up the cloud
  1 - Install Amazon EC2 plugin
