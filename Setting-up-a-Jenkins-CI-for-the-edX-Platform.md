@@ -35,6 +35,7 @@
       - Select option according to needs
       - remote user: jenkins
       - instance cap: 22
+   5 - configure the security group
 
 # Setting up a github organization for project sources
   1 - Go to Manage Jenkins/ Configure System
