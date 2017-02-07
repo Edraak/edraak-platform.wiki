@@ -1,6 +1,18 @@
 # Setting up Jenkins
 
-## Initial setup
+## Setting up the jenkins worker
+1. Checkout the eucalyptus configuration repo ([eucalyptus.2](https://github.com/edx/configuration/tree/open-release/eucalyptus.2) or use [Edraak's PR #22](https://github.com/Edraak/configuration/pull/22)).
+2. For non-Edraak users, you have to comment the step `Verify that postfix (mail server) is listening`
+   in the file `playbooks/roles/jenkins_worker/tasks/test_platform_worker.yml`. to solve a bug in the `jenkins_worker` role.
+3. Add the worker to your inventory (or SSH config), so Ansible can connect.
+4. Make sure your configuration repo has all the requirements installed on your dev machine, typically this is done using a python virtual env (some prior-knowledge here is assumed).
+3. Provision the worker using the following command: 
+   `$ ansible-playbook playbooks/edx-east/jenkins_worker.yml -i inventory.ini`
+4. Take an amazon machine image (AMI) for the worker.
+5. Now you're done, the Jenkins-master will be configured to use this AMI to spin up worker machines on demand.
+
+
+## Initial Jenkins master setup
 
 1. Install SSL, EC2, Load Balancer
 1. Install Jenkins on ubuntu machine from terminal
