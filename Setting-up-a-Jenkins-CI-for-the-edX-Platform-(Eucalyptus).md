@@ -83,5 +83,15 @@
 * Click on **Send me everything**
 * Save the hook
 
+## Integrating with Codecov.io
+1. Go to the organization.
+2. Add a credentials domain.
+3. Add a *Secret text* credential. 
+  - ID: `CODECOV_TOKEN`
+  - Secrete: Get it from <https://codecov.io/>
+  - Description: `Codecov.io token to upload the coverage reports`
+4. Save and enjoy!
+
+
 ## Profit!
 Code and make some profit!
