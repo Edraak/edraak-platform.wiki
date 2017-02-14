@@ -11,6 +11,8 @@
 4. Take an amazon machine image (AMI) for the worker.
 5. Now you're done, the Jenkins-master will be configured to use this AMI to spin up worker machines on demand.
 
+### Setup the Lettuce Worker
+*TBD*
 
 ## Initial Jenkins master setup
 
@@ -22,7 +24,7 @@
 1. Install the following jenkins plugins:
    1. Github authentication plugins
    1. Blue Ocean Data
-1. Configur github authentication from (Confgure Global Security):
+1. Configure github authentication from (Confgure Global Security):
    1. go to github organization, and create oauth application
    1. fill in client id and client secret
    1. section 
@@ -51,6 +53,9 @@
 1. configure the security group
 1. give a name for the AMI
 1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
+
+### Setting up the Lettuce Workers
+TBD
 
 ## Setting up a github organization for project sources
 1. Go to Manage Jenkins/ Configure System
