@@ -83,7 +83,7 @@
 * Click on **Send me everything**
 * Save the hook
 
-## Integrating with Codecov.io
+## Integrating with Codecov.io (bumper! it doesn't work yet)
 1. Go to the organization.
 2. Add a credentials domain.
 3. Add a *Secret text* credential. 
