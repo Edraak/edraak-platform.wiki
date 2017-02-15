@@ -26,12 +26,12 @@
    1. Blue Ocean Data
 1. Configure github authentication from (Confgure Global Security):
    1. go to github organization, and create oauth application
-   1. fill in client id and client secret
-   1. section 
-   1. project based matrix authorization 
+   2. fill in client id and client secret
+   3. section 
+   4. project based matrix authorization 
       1. Add organization in 
-      1. check everything for the organization only, not anonymous
-      1. Save
+      2. check everything for the organization only, not anonymous
+      3. Save
 
 ## Setting up the cloud
 1. Install Amazon EC2 plugin
@@ -59,12 +59,13 @@ TBD
 
 ## Setting up a github organization for project sources
 1. Go to Manage Jenkins/ Configure System
-1. Add Github organization to project sources
-1. Owner: Edraak
+2. Add Github organization to project sources
+3. Owner: Edraak
       * Credentials: edraak-bot
       * Repository name pattern: .* (all)
       * Build origin branches
       * Build origin branches also filed as PRs	
+4. Configure the "Orphaned Item Strategy" to your preference (we chose not to discard anything)
 
 ## AWS IAM Setup:
 1. Create a policy for IAM AWS user to limit access to only one resource
