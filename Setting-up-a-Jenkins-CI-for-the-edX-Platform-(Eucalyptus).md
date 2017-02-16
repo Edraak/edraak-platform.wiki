@@ -11,9 +11,6 @@
 4. Take an amazon machine image (AMI) for the worker.
 5. Now you're done, the Jenkins-master will be configured to use this AMI to spin up worker machines on demand.
 
-### Setup the Lettuce Worker
-*TBD*
-
 ## Initial Jenkins master setup
 
 1. Install SSL, EC2, Load Balancer
@@ -21,16 +18,16 @@
 1. Complete installation on ui
 1. Install Jenkins suggested plugins
 1. Create credentials (Admin)
-1. Install the following jenkins plugins:
+1. Install the following Jenkins plugins:
    1. Github authentication plugins
    1. Blue Ocean Data
-1. Configure github authentication from (Confgure Global Security):
-   1. go to github organization, and create oauth application
+1. Configure Github authentication from (Configure Global Security):
+   1. go to Github organisation, and create o-Auth application
    2. fill in client id and client secret
    3. section 
-   4. project based matrix authorization 
-      1. Add organization in 
-      2. check everything for the organization only, not anonymous
+   4. project based matrix authorisation 
+      1. Add organisation in 
+      2. check everything for the organisation only, not anonymous
       3. Save
 
 ## Setting up the cloud
@@ -69,16 +66,17 @@ TBD
 
 ## AWS IAM Setup:
 1. Create a policy for IAM AWS user to limit access to only one resource
-1. Policy should allow access to load balancer, ec2, ssl
+1. Policy should allow access to load balancer, EC2, SSL
 
-## Configure the organization
-* Create a new organization
+## Configure the organisation
+* Create a new organisation
 * Owner set to `Edraak`
 * Scan credentials to `edraak-bot`
 * Repository name pattern `.*jenkins.*`  # TOOD: Consider using something
    like: `edx-platform` instead
 * Advanced: Include branches to `*`  # TODO: Consider setting it to master
 * Advanced: Check all build checkboxes  # TODO: Consider choosing a more reasonable option
+* Under **Orphaned Item Strategy** uncheck **Discard old items**
 * Click save
 * Wait for the scan
 
@@ -90,7 +88,7 @@ TBD
 * Save the hook
 
 ## Integrating with Codecov.io (bumper! it doesn't work yet)
-1. Go to the organization.
+1. Go to the organisation.
 2. Add a credentials domain.
 3. Add a *Secret text* credential. 
   - ID: `CODECOV_TOKEN`
