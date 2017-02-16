@@ -51,9 +51,6 @@
 1. give a name for the AMI
 1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
 
-### Setting up the Lettuce Workers
-TBD
-
 ## Setting up a github organization for project sources
 1. Go to Manage Jenkins/ Configure System
 2. Add Github organization to project sources
@@ -62,7 +59,6 @@ TBD
       * Repository name pattern: .* (all)
       * Build origin branches
       * Build origin branches also filed as PRs	
-4. Configure the "Orphaned Item Strategy" to your preference (we chose not to discard anything)
 
 ## AWS IAM Setup:
 1. Create a policy for IAM AWS user to limit access to only one resource
