@@ -246,7 +246,7 @@ Mostly all the issues below can be marked as #ospr
   - [x] add urls to Edraak specific features
 
 ### user-accounts
-  - [ ] Validate required extra fields in the account settings  #here
+  - [ ] Validate required extra fields in the account settings  #ospr
 
 ### ux
   - [ ] Add some space for the community TA label in the forum
@@ -254,11 +254,11 @@ Mostly all the issues below can be marked as #ospr
   - [ ] Custom Edraak theme.
   - [ ] Fixed the font-size of .posted-details in content-specific discussions
   - [ ] Fixing discussions widget form width.
-  - [ ] Make the callout blue for updated posts (read, but with new comments)
+  - [ ] Make the callout blue for updated posts (read, but with new comments)  #ospr ?
   - [ ] Update markdown editor, add link and image modals.
-  - [ ] Use Edraak's of django-countries fork to support `COUNTRIES_FIRST_SORT`
+  - [ ] Use Edraak's of django-countries fork to support `COUNTRIES_FIRST_SORT`  #ospr
   - [ ] fix group heading padding in courseware sidebar
-  - [ ] fixed issues in calculator help -->
+  - [x] fixed issues in calculator help  #duplicate
   - [ ] to clarify checking email for account validation
 
 ### video pipeline
@@ -266,4 +266,4 @@ Mostly all the issues below can be marked as #ospr
   - [ ] Auto-fill sane YouTube video titles
 
 ### video-player
-  - [ ] LMS: new UI for video player + AFontGarde iconfonts (cherry-pick)
+  - [x] LMS: new UI for video player + AFontGarde iconfonts (cherry-pick)
