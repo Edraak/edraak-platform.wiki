@@ -13,7 +13,7 @@
 ### calculator
   - [ ] Calculator UI difficulit to access (cherry-pick)
   - [ ] Fix multiple issues, https://github.com/Edraak/edx-platform/pull/153
-  - [ ] fix multiple isses, https://github.com/Edraak/edx-platform/pull/153
+  - [x] fix multiple isses, https://github.com/Edraak/edx-platform/pull/153
 
 ### certificates
   - [ ] Refactored certificate user flow
@@ -23,33 +23,33 @@
   - [ ] Support filters in catalogue API
 
 ### cherry-pick
-  - [ ] Change Final Check to Check
-  - [ ] Deprecate escaping in display_name_with_default
-  - [ ] Fix Beta Testers access courseware in self-paced courses ECOM-3612
-  - [ ] Fix studio stuck on loading issue: https://github.com/edx/edx-platform/pull/11509
-  - [ ] Increase IP-based rate-limit. Add admin panel for both account-based and IP-based.
-  - [ ] Modify CourseOverviews to create course image thumbnails.
+  - [x] Change Final Check to Check
+  - [x] Deprecate escaping in display_name_with_default
+  - [x] Fix Beta Testers access courseware in self-paced courses ECOM-3612
+  - [x] Fix studio stuck on loading issue: https://github.com/edx/edx-platform/pull/11509
+  - [x] Increase IP-based rate-limit. Add admin panel for both account-based and IP-based.
+  - [x] Modify CourseOverviews to create course image thumbnails.
 
 ### cherry-pick mobile
-  - [ ] Add filters support on course catalogue API
+  - [x] Add filters support on course catalogue API
 
 ### cherry-picks
-  - [ ] Mobile app required cherry-picks
+  - [x] Mobile app required cherry-picks
 
 ### config
   - [ ] Allow configuring CSRF cookie settings from the configuration repo
   - [ ] Allow defining admins as tuple
-  - [ ] suppress log messages on tests
-  - [ ] use platform-name instead of site-name (deprecated)
+  - [x] suppress log messages on tests
+  - [ ] use platform-name instead of site-name (deprecated).  #ospr
 
 ### contact-us
-  - [ ] Implement edraak contact us module
+  - [x] Implement edraak contact us module  #mktg-ignore
 
 ### copyright
-  - [ ] Update copyright footer date dynamically
+  - [ ] Update copyright footer date dynamically  #ospr
 
 ### courses
-  - [ ] Hardcoded `AnonymousUser()` to hide unpublished courses always
+  - [x] Hardcoded `AnonymousUser()` to hide unpublished courses always  #mktg-ignore  #here
 
 ### courseware
   - [ ] Control course image size (cherry-pick)
