@@ -6,7 +6,7 @@
   - [ ] Increase the length of minimum password length #ospr ?
   - [ ] Opening Signup Terms of Service in a new tab.  #ospr
 
-### bayt
+### bayt (ignore)
   - [x] Email verification if the user has a different email on Bayt.com.  #ignore
   - [x] Put certificate and share buttons in a specific page. #ignore
 
@@ -24,7 +24,7 @@
   - [x] Support filters in catalogue API
 
 ### cherry-pick
-  - [x] Change Final Check to Check
+  - [ ] Change Final Check to Check #ignore for now
   - [x] Deprecate escaping in display_name_with_default
   - [x] Fix Beta Testers access courseware in self-paced courses ECOM-3612
   - [x] Fix studio stuck on loading issue: https://github.com/edx/edx-platform/pull/11509
@@ -40,7 +40,7 @@
 ### config
   - [ ] Allow configuring CSRF cookie settings from the configuration repo
   - [ ] Allow defining admins as tuple
-  - [x] suppress log messages on tests
+  - [x] suppress log messages on tests *use --nologcapture*
   - [ ] use platform-name instead of site-name (deprecated).  #ospr
 
 ### contact-us
@@ -66,7 +66,7 @@
   - [x] Use domains instead of ports.  #ignore
 
 ### discussion
-  - [ ] Fixed the the file upload dialog in discussion  #ospr OR done??
+  - [ ] Fixed the the file upload dialog in discussion  #ospr OR done?? not
   - [x] Remove Mustache usage from discussions (cherry-pick)
   - [x] Update discussion markdown editor add link and image modals (cherry-pick)
 
@@ -96,7 +96,7 @@
 
 ### edraak-i18n
   - [x] Allow edraak language change
-  - [x] hardcode edraak platform name in Arabic
+  - [ ] hardcode edraak platform name in Arabic
 
 ### edraak-university
   - [x] Export university ID information in grade reports
@@ -267,3 +267,10 @@ Mostly all the issues below can be marked as #ospr
 
 ### video-player
   - [x] LMS: new UI for video player + AFontGarde iconfonts (cherry-pick)
+
+
+### edx/Edraak features to keep in mind:
+  - [ ] edx proctoring
+  - [ ] edx entrance exam
+  - [ ] edx ora
+
