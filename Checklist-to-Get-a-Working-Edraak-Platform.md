@@ -1,0 +1,25 @@
+# Overview
+
+This is a checklist for building a fresh Edraak installation. It applies both on devstack and production. If the list is missing something. Please consider updating it!
+
+## Optional Features
+All `edraak_(` modules are disabled by default and guarded with features with the following convention:
+
+ - `FEATURES['EDRAAK_UNIVERSITY_APP'] = True`
+ - `FEATURES['EDRAAK_I18N_APP'] = True`
+
+Some modules have additional features like:
+
+ - `FEATURES['EDRAAK_UNIVERSITY_CSV_EXPORT']`
+
+## Mandatory Features
+
+While it is desired to have all Edraak features guarded with feature flags. Some features are simply hardcoded within the platform for various reasons. Few examples are highlighted below:
+
+ - Although the `DefaultLocaleMiddleware` is enabled and disabled using `EDRAAK_I18N_APP` it is always added to `MIDDLEWARE_CLASSES` because of implementation difficulties otherwise.
+ - Same applies for the `UniversityIDTab` and `EDRAAK_UNIVERSITY_APP`. The tab is always added and hardcoded into the platform, but can be disabled through the course feature.
+ - The XModule field `enable_university_id` for courses is always visible. However it won't have an effect unless the `EDRAAK_UNIVERSITY_APP` is enabled. edX platform does not support conditional course fields.
+ - All inline changes outside the `edraak_*` apps. While it is OK to have some, we should always contribute it to edX to keep them at the minimum.
+
+## Database Migrations
+The database migrations for `edraak_*` app won't run unless the feature is enabled in the `{lms,cms}.env.json` file. However, disabling the feature won't rollback the migration. This has to be done manually, and of course, carefully.
