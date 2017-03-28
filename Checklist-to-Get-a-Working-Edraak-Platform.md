@@ -3,7 +3,7 @@
 This is a checklist for building a fresh Edraak installation. It applies both on devstack and production. If the list is missing something. Please consider updating it!
 
 ## Optional Features
-All `edraak_(` modules are disabled by default and guarded with features with the following convention:
+All `edraak_*` modules are disabled by default and guarded with features with the following convention:
 
  - `FEATURES['EDRAAK_UNIVERSITY_APP'] = True`
  - `FEATURES['EDRAAK_I18N_APP'] = True`
