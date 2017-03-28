@@ -21,5 +21,11 @@ While it is desired to have all Edraak features guarded with feature flags. Some
  - The XModule field `enable_university_id` for courses is always visible. However it won't have an effect unless the `EDRAAK_UNIVERSITY_APP` is enabled. edX platform does not support conditional course fields.
  - All inline changes outside the `edraak_*` apps. While it is OK to have some, we should always contribute it to edX to keep them at the minimum.
 
+## Assets Compilation
+University ID and other fixes require asset processing before they fully work.
+
+## Requirement Installations
+University ID, requires `paver install_prereqs` and restart the server in order for the tab to work properly. If the tab doesn't show on a specific course, (it is a known issue from edX) the solution is to click "Save" in the advanced configuration page to make it appear.
+
 ## Database Migrations
 The database migrations for `edraak_*` app won't run unless the feature is enabled in the `{lms,cms}.env.json` file. However, disabling the feature won't rollback the migration. This has to be done manually, and of course, carefully.
