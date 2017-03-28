@@ -29,3 +29,6 @@ University ID, requires `paver install_prereqs` and restart the server in order 
 
 ## Database Migrations
 The database migrations for `edraak_*` app won't run unless the feature is enabled in the `{lms,cms}.env.json` file. However, disabling the feature won't rollback the migration. This has to be done manually, and of course, carefully.
+
+## Making the Arabic a Default Language
+The code now fully supports a default site language (unlike edX's). This is still needs to be enabled using the DarkLang configuration in the admin panel *and* by setting the `"LANGUAGE_CODE": "ar"` in the `*.env.json` files. 
