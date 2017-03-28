@@ -1,5 +1,7 @@
 *This draft was used to move the tasks to the Open edX project on Asana. It is not needed anymore.*
 
+----
+
 ### account-settings
   - [ ] Removing this field because it's useless, according to QA  #ospr
 
