@@ -12,6 +12,17 @@ Some modules have additional features like:
 
  - `FEATURES['EDRAAK_UNIVERSITY_CSV_EXPORT']`
 
+## Making KAFD/ForUs Works
+The `edraak_forus` app expects the country field to be enabled in the registration form, otherwise it just won't work. This can be enabled with Ansible configuration, but also can be enabled in the `lms.env.json` file:
+
+```js
+    "REGISTRATION_EXTRA_FIELDS": {
+        // ... other settings ...
+        "country": "required",
+        // ... other settings ...
+    }, 
+```
+
 ## Mandatory Features
 
 While it is desired to have all Edraak features guarded with feature flags. Some features are simply hardcoded within the platform for various reasons. Few examples are highlighted below:
