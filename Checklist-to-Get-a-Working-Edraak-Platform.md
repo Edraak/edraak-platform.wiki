@@ -44,7 +44,19 @@ The database migrations for `edraak_*` app won't run unless the feature is enabl
 ## Making the Arabic a Default Language
 The code now fully supports a default site language (unlike edX's). This is still needs to be enabled using the DarkLang configuration in the admin panel *and* by setting the `"LANGUAGE_CODE": "ar"` in the `*.env.json` files. 
 
- - There's also another feature to be enabled which is `SHOW_LANGUAGE_SELECTOR`. This allows the `en/ar` buttons to appear.
+On the devstack the following commands need to be run in order for the DarkLang configs to work:
+
+```
+$ mysql_tzinfo_to_sql /usr/share/zoneinfo | sudo mysql -D mysql -u root
+$ sudo mysql -u root -e "flush tables;" mysql 
+```
+
+Add the following configs to the DarkLang `ar,en`, it should work now.
+
+## Dual Language Site
+To enable English/Arabic language switching enable `SHOW_LANGUAGE_SELECTOR` feature. This allows the `en/ar` buttons to appear.
+
+One thing to note that you also need to have the correct DarkLang configs enabled.
 
 ## Use the Edraak Theme
 To activate comprehensive theme in lms.env.json:
