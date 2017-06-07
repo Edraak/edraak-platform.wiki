@@ -1,12 +1,3 @@
-## Changes for theme
-To activate comprehensive theme in lms.env.json:
-
-* `ENABLE_COMPREHENSIVE_THEMING: true,`
-* `COMPREHENSIVE_THEME_DIRS: ["/edx/app/edxapp/themes"],`
-* `DEFAULT_SITE_THEME: "edraak-platform-theme",`
-
-The theme is available at https://github.com/Edraak/edraak-platform-theme
-
 ## CMS AWS.PY
 ```
 diff --git a/cms/envs/aws.py b/cms/envs/aws.py
