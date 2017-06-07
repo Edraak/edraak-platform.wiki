@@ -43,3 +43,14 @@ The database migrations for `edraak_*` app won't run unless the feature is enabl
 
 ## Making the Arabic a Default Language
 The code now fully supports a default site language (unlike edX's). This is still needs to be enabled using the DarkLang configuration in the admin panel *and* by setting the `"LANGUAGE_CODE": "ar"` in the `*.env.json` files. 
+
+ - There's also another feature to be enabled which is `SHOW_LANGUAGE_SELECTOR`. This allows the `en/ar` buttons to appear.
+
+## Use the Edraak Theme
+To activate comprehensive theme in lms.env.json:
+
+* `ENABLE_COMPREHENSIVE_THEMING: true,`
+* `COMPREHENSIVE_THEME_DIRS: ["/edx/app/edxapp/themes"],`
+* `DEFAULT_SITE_THEME: "edraak-platform-theme",`
+
+The theme is available at https://github.com/Edraak/edraak-platform-theme
