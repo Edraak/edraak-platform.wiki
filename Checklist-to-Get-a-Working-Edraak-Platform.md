@@ -73,12 +73,12 @@ Follow the [edX's guide](https://github.com/edx/edx-platform/wiki/Alternate-site
 ```
     "MKTG_URLS": {
         "ROOT": "http://localhost:8000",
-        "ABOUT": "about-us/",
-        "PRIVACY": "privacy-policy/",
-        "TOS": "terms-of-service/",
-        "COURSES": "courses/",
-        "CONTACT": "help/center/",
-        "HELP_CENTER": "help/center/",
-        "BLOG": "blog/"
-    }
+        "ABOUT": "/about-us/",
+        "PRIVACY": "/privacy-policy/",
+        "TOS": "/terms-of-service/",
+        "COURSES": "/courses/",
+        "CONTACT": "/help/center/",
+        "HELP_CENTER": "/help/center/",
+        "BLOG": "/blog/"
+    },
 ```
