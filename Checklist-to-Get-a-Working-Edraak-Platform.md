@@ -71,14 +71,14 @@ The theme is available at https://github.com/Edraak/edraak-platform-theme
 Follow the [edX's guide](https://github.com/edx/edx-platform/wiki/Alternate-site-for-marketing-links). To get something to start with for `MKTG_URLS` here's a sample:
 
 ```
-    "MKTG_URLS": {
-        "ROOT": "http://localhost:8000",
-        "ABOUT": "/about-us/",
-        "PRIVACY": "/privacy-policy/",
-        "TOS": "/terms-of-service/",
-        "COURSES": "/courses/",
-        "CONTACT": "/help/center/",
-        "HELP_CENTER": "/help/center/",
-        "BLOG": "/blog/"
-    },
+"MKTG_URLS": {
+    "ROOT": "http://localhost:8000",
+    "ABOUT": "/about-us/",
+    "PRIVACY": "/privacy-policy/",
+    "TOS": "/terms-of-service/",
+    "COURSES": "/courses/",
+    "CONTACT": "/help/center/",
+    "HELP_CENTER": "/help/center/",
+    "BLOG": "/blog/"
+}
 ```
