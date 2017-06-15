@@ -66,3 +66,19 @@ To activate comprehensive theme in lms.env.json:
 * `DEFAULT_SITE_THEME: "edraak-platform-theme",`
 
 The theme is available at https://github.com/Edraak/edraak-platform-theme
+
+## Enable the Edraak Marketing Site
+Follow the [edX's guide](https://github.com/edx/edx-platform/wiki/Alternate-site-for-marketing-links). To get something to start with for `MKTG_URLS` here's a sample:
+
+```
+"MKTG_URLS": {
+        "ROOT": "http://localhost:8000",
+        "ABOUT": "about-us/",
+        "PRIVACY": "privacy-policy/",
+        "TOS": "terms-of-service/",
+        "COURSES": "courses/",
+        "CONTACT": "help/center/",
+        "HELP_CENTER": "help/center/",
+        "BLOG": "blog/"
+    }
+```
