@@ -1,7 +1,7 @@
 # Setting up Jenkins
 
 ## Setting up the jenkins worker
-1. Checkout the eucalyptus configuration repo ([ficus.3](https://github.com/edx/configuration/tree/open-release/ficus.3) or use [Edraak's PR #22](https://github.com/Edraak/configuration/pull/22)).
+1. Checkout the ficus configuration repo ([ficus.3](https://github.com/edx/configuration/tree/open-release/ficus.3) or use [Edraak's PR #22](https://github.com/Edraak/configuration/pull/22)).
 2. For non-Edraak users, you have to comment the step `Verify that postfix (mail server) is listening`
    in the file `playbooks/roles/jenkins_worker/tasks/test_platform_worker.yml`. to solve a bug in the `jenkins_worker` role.
 3. Add the worker to your inventory (or SSH config), so Ansible can connect.
