@@ -64,6 +64,7 @@ To activate comprehensive theme in lms.env.json:
 * `ENABLE_COMPREHENSIVE_THEMING: true,`
 * `COMPREHENSIVE_THEME_DIRS: ["/edx/app/edxapp/themes"],`
 * `DEFAULT_SITE_THEME: "edraak-platform-theme",`
+* `EDXAPP_COMPREHENSIVE_THEME_LOCALE_PATHS: theme/conf/locale` (possibly)
 
 The theme is available at https://github.com/Edraak/edraak-platform-theme
 
