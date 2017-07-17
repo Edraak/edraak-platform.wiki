@@ -15,7 +15,7 @@ Some modules have additional features like:
 The commands below should help to provide you an overview of those features:
 
  - `$ git grep EDRAAK_`
- - `$ git grep EDRAAK_ | grep -oe 'EDRAAK_[0-9A-Z_]*' | sort | uniq`
+ - `$ git grep EDRAAK_ | grep -oE '[0-9A-Z_]{3,}' | sort | uniq`
 
 ## Making KAFD/ForUs Works
 The `edraak_forus` app expects the country field to be enabled in the registration form, otherwise it just won't work. This can be enabled with Ansible configuration, but also can be enabled in the `lms.env.json` file:
