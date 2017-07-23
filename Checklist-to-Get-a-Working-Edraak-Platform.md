@@ -113,5 +113,6 @@ Anyway here's what I did to get it working:
 
 This is how it looks like:
 
-
+<kbd>
 <img width="250" src="img/html-cert.png" alt="HTML Certificates" />
+</kbd>
