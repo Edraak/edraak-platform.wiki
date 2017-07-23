@@ -88,3 +88,29 @@ Follow the [edX's guide](https://github.com/edx/edx-platform/wiki/Alternate-site
     "BLOG": "/blog/"
 }
 ```
+
+## Enabling HTML Certificate
+
+Although documented by [edX](http://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/latest/configuration/enable_certificates.html). I spent a day to figure it out. Especially that edX maintains four different certificate generation methods (3 PDFs and one HTML)!
+
+Anyway here's what I did to get it working:
+
+1) `"CERTIFICATES_HTML_VIEW": true` in both `{lms,cms}.env.json` files
+
+2) Advanced settings: Enable **Certificate Web/HTML View Enabled** for the course
+
+3) Some configuration in [`/admin/certificates/`](http://localhost:8000/admin/certificates/)
+
+4) More configuration in [`/admin/organizations/`](http://localhost:8000/admin/organizations/)
+
+5) Even more configuration in [`/admin/course_modes/`](http://localhost:8000/admin/course_modes/)
+
+6) _Suddenly_, you’ll have the **Certificate** button displayed in the **Settings** dropdown  in Studio
+
+  * [`/certificates/course-v1:edX+DemoX+Demo_Course`](http://localhost:8001/certificates/course-v1:edX+DemoX+Demo_Course)
+
+  * Click on **Preview Certificate** button
+
+This is how it looks like:
+
+
