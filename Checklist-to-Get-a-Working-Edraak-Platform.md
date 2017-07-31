@@ -89,7 +89,11 @@ Follow the [edX's guide](https://github.com/edx/edx-platform/wiki/Alternate-site
 }
 ```
 
-## Enabling HTML Certificate
+## Enabling PDF Certificates
+ - Enable the feature flag `EDRAAK_CERTIFICATES_APP` in LMS.
+ - Install `libmagickwand` in the system: `$ apt-get install libmagickwand-dev`
+
+## Enabling HTML Certificate (Not Used)
 
 Although documented by [edX](http://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/latest/configuration/enable_certificates.html). I spent a day to figure it out. Especially that edX maintains four different certificate generation methods (3 PDFs and one HTML)!
 
