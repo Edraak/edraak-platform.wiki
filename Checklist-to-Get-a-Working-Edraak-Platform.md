@@ -63,6 +63,11 @@ To enable English/Arabic language switching enable `SHOW_LANGUAGE_SELECTOR` feat
 
 One thing to note that you also need to have the correct DarkLang configs enabled.
 
+### Fixing Legacy DarkLang Bug
+```
+DELETE FROM user_api_userpreference WHERE `key` = "dark-lang";
+```
+
 ## Use the Edraak Theme
 To activate comprehensive theme in lms.env.json:
 
