@@ -12,7 +12,7 @@ Some modules have additional features like:
 
  - `FEATURES['EDRAAK_UNIVERSITY_CSV_EXPORT']`
 
-The commands below should help to provide you an overview of those features:
+Except for `ENABLE_ARABIC_MATHJAX` the commands below should help to provide you an overview of those features:
 
  - `$ git grep EDRAAK_`
  - `$ git grep EDRAAK_ | grep -oE '[0-9A-Z_]{3,}' | sort | uniq`
