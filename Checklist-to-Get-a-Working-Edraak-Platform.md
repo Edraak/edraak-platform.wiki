@@ -95,7 +95,7 @@ Follow the [edX's guide](https://github.com/edx/edx-platform/wiki/Alternate-site
 ```
 
 ## Enabling PDF Certificates
- - Enable the feature flag `EDRAAK_CERTIFICATES_APP` in LMS.
+ - Enable both of `EDRAAK_CERTIFICATES_APP` and `ORGANIZATIONS_APP` features.
  - Install `libmagickwand` in the system: `$ apt-get install libmagickwand-dev`
 
 ## Enabling HTML Certificate (Not Used)
