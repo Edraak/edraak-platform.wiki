@@ -26,4 +26,4 @@ Sometimes, the PRs is needed urgently at Edraak, thus we create another pull req
 
 The duplicate (internal) pull request should include a link to the other pull request and the label [`ospr-duplicate`](https://github.com/Edraak/edraak-platform/pulls?q=label%3Aospr-duplicate).
 
-So far this has to be tracked manually, but it could be automated.
+So far this has to be tracked manually, but [it could be automated](https://github.com/Edraak/repo-summary/issues/6).
