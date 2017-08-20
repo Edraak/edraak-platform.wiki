@@ -1,4 +1,5 @@
 # Open Source Pull Requests on the edX GitHub Organization
+This is a list of pull requests lists that Edraak members have created to edX. This is useful to track duplicate PRs on both platforms.
 
 ## Pull Requests
 This section is meant to both machine and human readable.
@@ -17,3 +18,12 @@ GitHub handle: `@OmarIthawi`
 GitHub handle: `@Salomari1987`
  * [Open](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+author%3ASalomari1987+org%3Aedx)
  * [Merged](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Amerged+is%3Apr+author%3ASalomari1987+org%3Aedx)
+
+## Duplicate PRs
+Most of the time it takes weeks for small PRs to get merged at edX. While not very productive, this is OK most of the time. 
+
+Sometimes, the PRs is needed urgently at Edraak, thus we create another pull request internally that is essentially a duplicate. 
+
+The duplicate (internal) pull request should include a link to the other pull request and the label [`ospr-duplicate`](https://github.com/Edraak/edraak-platform/pulls?q=label%3Aospr-duplicate).
+
+So far this has to be tracked manually, but it could be automated.
