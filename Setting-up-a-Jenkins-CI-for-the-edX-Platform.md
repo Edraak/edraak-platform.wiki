@@ -57,8 +57,7 @@
 2. Add Github organization to project sources
 3. Owner: Edraak
       * Credentials: edraak-bot
-      * Repository name pattern: .* (all)
-      * Build origin branches
+      * Repository name pattern: `edraak-platform|test-github-pr-jenkins` (all)
       * Build origin branches also filed as PRs	
 
 ## AWS IAM Setup:
