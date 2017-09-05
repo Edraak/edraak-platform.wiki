@@ -30,6 +30,8 @@
       3. Save
 
 ## Setting up the cloud
+**Note:** If you can't find the region you want edit the AMI policy and make it less restrictive, then make it restrictive again to ensure that Jenkins doesn't CRACK everything on your AWS.
+
 1. Install Amazon EC2 plugin
 1. Restart server jenkinsurl/
 1. There is an error/ discard 
