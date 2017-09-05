@@ -19,7 +19,7 @@
 1. Create credentials (Admin)
 1. Install the following Jenkins plugins:
    1. Github authentication plugins (Optional)
-   1. Blue Ocean Data
+   1. Blue Ocean
 1. Configure Github authentication from (Configure Global Security) -- Take care, do this at your peril!:
    1. go to Github organisation, and create o-Auth application
    2. fill in client id and client secret
