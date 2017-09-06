@@ -13,6 +13,8 @@
 ## Initial Jenkins master setup
 
 1. Install SSL, EC2, Load Balancer (port 443 -> 8700)
+1. configure domain to alias the LB
+1. change jenkins home -> Manage jenkins -> Configure System -> jenkins url to your domain.
 1. Run edraak_jenkins_master play on a machine (@configuration-secure/edraak/jenkins-master.yml)
 1. Credentials @configuration-secure/edraak/edraak_roles/edraak_jenkins_master/defaults/main.yml
 
