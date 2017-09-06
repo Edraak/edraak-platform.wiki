@@ -91,7 +91,11 @@ change ap-southeast-1 to your region name
   1. Add AMI (on which you have configured the worker for jenkins) to cloud
     1. Select option according to needs
     1. remote user: jenkins
-    1. instance cap: 22
+    1. instance cap: 66
+    <kbd>
+    <img width="250" src="img/ami_configs.png" />
+    </kbd>
+
 1. configure the security group
 1. give a name for the AMI
 1. **Check:** Stop/Disconnect on Idle Timeout on the EC2 cloud
@@ -104,10 +108,6 @@ change ap-southeast-1 to your region name
       * Repository name pattern: `edraak-platform|test-github-pr-jenkins` (all)
       * Build origin branches also filed as PRs	
 
-## AWS IAM Setup:
-1. Create a policy for IAM AWS user to limit access to only one resource
-1. Policy should allow access to load balancer, EC2, SSL
-
 ## Configure the organisation
 * Create a new organisation
 * Owner set to `Edraak`
@@ -116,7 +116,6 @@ change ap-southeast-1 to your region name
    like: `edx-platform` instead
 * Advanced: Include branches to `*`  # TODO: Consider setting it to master
 * Advanced: Check all build checkboxes  # TODO: Consider choosing a more reasonable option
-* Under **Orphaned Item Strategy** uncheck **Discard old items**
 * Click save
 * Wait for the scan
 
