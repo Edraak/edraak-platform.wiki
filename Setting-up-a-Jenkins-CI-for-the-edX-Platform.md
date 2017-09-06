@@ -12,30 +12,74 @@
 
 ## Initial Jenkins master setup
 
-1. Install SSL, EC2, Load Balancer
-1. Install Jenkins on ubuntu machine from terminal
-1. Complete installation on ui
-1. Install Jenkins suggested plugins
-1. Create credentials (Admin)
-1. Install the following Jenkins plugins:
-   1. Github authentication plugins (Optional)
-   1. Blue Ocean
-1. Configure Github authentication from (Configure Global Security) -- Take care, do this at your peril!:
-   1. go to Github organisation, and create o-Auth application
-   2. fill in client id and client secret
-   3. section 
-   4. project based matrix authorisation 
-      1. Add organisation in 
-      2. check everything for the organisation only, not anonymous
-      3. Save
+1. Install SSL, EC2, Load Balancer (port 443 -> 8700)
+1. Run edraak_jenkins_master play on a machine (@configuration-secure/edraak/jenkins-master.yml)
+1. Credentials @configuration-secure/edraak/edraak_roles/edraak_jenkins_master/defaults/main.yml
 
 ## Setting up the cloud
 **Note:** If you can't find the region you want edit the AMI policy and make it less restrictive, then make it restrictive again to ensure that Jenkins doesn't CRACK everything on your AWS.
-
-1. Install Amazon EC2 plugin
-1. Restart server jenkinsurl/
-1. There is an error/ discard 
-1. Manage jenkins/ Configure System:
+1. Crete aws/github users with proper permissions 
+change ap-southeast-1 to your region name
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Action": "ec2:Describe*",
+            "Effect": "Allow",
+            "Resource": "*",
+            "Condition": {
+                "StringEquals": {
+                    "ec2:Region": "ap-southeast-1"
+                }
+            }
+        },
+        {
+            "Action": "ec2:*",
+            "Effect": "Allow",
+            "Resource": "*",
+            "Condition": {
+                "StringEquals": {
+                    "ec2:Region": "ap-southeast-1"
+                }
+            }
+        },
+        {
+            "Effect": "Allow",
+            "Action": "elasticloadbalancing:*",
+            "Resource": "*",
+            "Condition": {
+                "StringEquals": {
+                    "ec2:Region": "ap-southeast-1"
+                }
+            }
+        },
+        {
+            "Effect": "Allow",
+            "Action": "cloudwatch:*",
+            "Resource": "*",
+            "Condition": {
+                "StringEquals": {
+                    "ec2:Region": "ap-southeast-1"
+                }
+            }
+        },
+        {
+            "Effect": "Allow",
+            "Action": "autoscaling:*",
+            "Resource": "*",
+            "Condition": {
+                "StringEquals": {
+                    "ec2:Region": "ap-southeast-1"
+                }
+            }
+        }
+    ]
+}
+```
+1. Add new your github/aws bot Credentials `<yourdomain>/credentials/store/system/domain/_/newCredentials`
+1. 
+1. Got to jenkins home -> Manage jenkins -> Configure System:
   1. Add new cloud
   1. Fill in details:
     1. Create IAM user on AWS, and add policy read only, then
