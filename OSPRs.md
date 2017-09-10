@@ -32,7 +32,6 @@ So far this has to be tracked manually, but [it could be automated](https://gith
 ### Problematic OSPRs
 Bellow is a list of problematic PRs that I couldn't cherry-pick now in our repo:
 
- - [Translated "of" string in steps student training](https://github.com/edx/edx-ora2/pull/919)
  - [Use platform_name instead of site_name in password reset email](https://github.com/edx/edx-platform/pull/14845)
  - [Fixed milestone issues](https://github.com/edx/edx-platform/pull/15623)
  - [Unicode Usernames](https://github.com/edx/edx-platform/pull/14729)
