@@ -29,7 +29,7 @@ The duplicate (internal) pull request should include a link to the other pull re
 
 So far this has to be tracked manually, but [it could be automated](https://github.com/Edraak/repo-summary/issues/6).
 
-### Porblematic OSPRs
+### Problematic OSPRs
 Bellow is a list of problematic PRs that I couldn't cherry-pick now in our repo:
 
  - https://github.com/edx/edx-ora2/pull/919
