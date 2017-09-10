@@ -32,6 +32,5 @@ So far this has to be tracked manually, but [it could be automated](https://gith
 ### Problematic OSPRs
 Bellow is a list of problematic PRs that I couldn't cherry-pick now in our repo:
 
- - [Use platform_name instead of site_name in password reset email](https://github.com/edx/edx-platform/pull/14845).
  - [Fixed milestone issues](https://github.com/edx/edx-platform/pull/15623).
  - [Unicode fixes for django_comment_client and request_cached decorator](https://github.com/edx/edx-platform/pull/14901): Wait till Hawthorn.
