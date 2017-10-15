@@ -27,26 +27,34 @@ The list below is meant to help *senior* full-stack software engineers to know a
 * Setup edX locally [use this guide](http://edx.readthedocs.io/projects/edx-installing-configuring-and-running/en/latest/installation/devstack/install_devstack.html)
 * Read [edX architecture documentation](http://edx.readthedocs.io/projects/edx-developer-guide/en/latest/architecture.html)
 * Learn [what the XBlocks](https://open.edx.org/xblocks) are and [how to write one](http://edx.readthedocs.io/projects/xblock-tutorial/en/latest/index.html)
-* Learn SaSS
-* Understand how RTL SaSS works in the context of Edraak
-* Learn Git very well and identify development workflow
-* Learn Ansible
-* Get Familiar with the edx-configuration project
-* Understand the different components that make up Edraak
-* Get a feel for the underlying fundamental data models, users, courses etc..
-* Register on the edx-platform mailing list on Google Groups
+* Learn [basic](http://sass-lang.com/guide) and [advanced](http://sass-lang.com/documentation/file.SASS_REFERENCE.html) Sass.
+* Learn [Bi-App-Sass](https://anasnakawa.github.io/bi-app-sass/) for writing LTR/RTL SaSS, and explore how it's being used at Open edX ([example](https://github.com/edx/edx-platform/blob/9f0fba0/lms/static/sass/discussion/_layouts.scss)).
+* Learn Git very well and identify development workflows:
+  - [Git basics](https://www.atlassian.com/git)
+  - [Advancerd Git: Rewriting History](https://www.atlassian.com/git/tutorials/rewriting-history)
+  - Install and learn [git-ospr](https://github.com/OmarIthawi/git-ospr) (Optional)
+* Learn Ansible:
+  - [Basics](https://www.digitalocean.com/community/tutorials/configuration-management-101-writing-ansible-playbooks)
+  - [Ansible Playbooks](http://docs.ansible.com/ansible/latest/playbooks_intro.html)
+* Get Familiar with the [edx-configuration](https://github.com/edx/configuration) project
+* Understand the different components that make up Edraak (check the rest of this document)
+* Get a feel for the underlying fundamental data models (and database tables): users, courses etc..
 * Get Familiar with AWS and all AWS services including, EC2, RDS, Elasticache, Cloudfront etc..
-* Understand Edraak's production setup on AWS
-* Configure local machine to be able to tunnel through SSH to be able to manage servers
+* Understand Edraak's production setup on AWS (a team member should give you a walkthrouhg)
+* Configure local machine to be able to tunnel through SSH to be able to manage servers (again, someone at Edraak should help you with this)
 * Get familiar with the different application setups on each server, including file system hierarchy, administrative scripts, logs etc..
+  - Mainly learn what's inside the `/edx/` directory
 * Take the NewRelic training course
 * Familiarize yourself with application/server monitoring on New Relic
 * Fix your first bug locally, and verify all is well
 * Merge change back into master
 * Get familiar with deploying to QA environment
 * Learn to deploy to production environment and all necessary steps including AWS and application tasks
-* Start working :)
 
+## Join the Community
+ - Register yourself in the [Google Groups](https://github.com/edx/edx-platform#getting-help)
+ - Join the [community Slack team](https://openedx-slack-invite.herokuapp.com/)
+ - Get yourself an Atlassian account to use the [edX JIRA](https://openedx.atlassian.net/)
 
 ## Become an edX Contributor
 So you'd like to contribute to Open edX (and you should, this is part of the job!). Be sure to checkout the links below:
