@@ -227,6 +227,15 @@ $ paver i18n_robot_push
 $ git push
 ```
 
+# Other Documents
+
+ - [[Dogwood Features Backlog (Archived)]]
+ - [[Checklist to Get a Working Edraak Platform]]
+ - Want to migrate from Ficus to something else? Read those:
+   - [edX Platform Migration Strategies](https://docs.google.com/document/d/1eDxoVXt_3Xr7Ydh2nNmKJq0q_AAZwm6M4ldeXptSjrM/edit)
+   - https://github.com/Edraak/edraak-platform/pull/47
+ - [Google Drive Documents](https://drive.google.com/drive/folders/0B4WxMtH3H6vqc0VBUTkzZ1VuRlU)
+
 ---
 
  1. The actual command `$ git diff --name-only 35389f open-release/ficus.master`
