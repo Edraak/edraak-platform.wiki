@@ -18,7 +18,7 @@ Usually it's better to ask someone in the team to guide you through the process.
 # What to Learn?
 Learning Open edX may seem like a maze, this section is dedicated to make it easier. Since there's no one linear way to learn Open edX, the subsections below tackles the problem from different aspects.
 
-## (Draft) The Edraak Rampup Process
+## The Edraak Rampup Process
 The list below is meant to help *senior* full-stack software engineers to know about the various technologies that are used in Open edX and Edraak. This is usually too much for someone who's just starting their career, so you should ask for guidance from other team members when you feel lost.
 
 * Read Chapters 1-10 of Python - [From Novice to Professional](https://www.amazon.com/Beginning-Python-Professional-Magnus-Hetland/dp/1484200292/ref=sr_1_1?ie=UTF8&qid=1508070437&sr=8-1&keywords=Python+-+From+Novice+to+Professional)
