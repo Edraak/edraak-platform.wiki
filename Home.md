@@ -132,24 +132,17 @@ The comments before each line (or group of lines) provides and overview of
 the changes.
 
 ```#!bash
-# Makes Honor the default enrollment mode.
-common/djangoapps/course_modes/edraak_helpers.py
-common/djangoapps/course_modes/helpers.py
-common/djangoapps/course_modes/models.py
-common/djangoapps/course_modes/tests/test_edraak_helpers.py
-common/djangoapps/course_modes/tests/test_models.py
-common/djangoapps/course_modes/tests/test_views.py
-common/djangoapps/course_modes/views.py
+# Makes Honor the default enrollment mode
+common/djangoapps/course_modes/tests
 
 # This app provides i18n customizations to Edraak. Mainly make the Arabic
-#      the default language and
+# the default language and
 common/djangoapps/edraak_i18n
 
 # More permissive rate limit and show the limits in the Admin
 common/djangoapps/edraak_ratelimit
 
-# General tests for miselenous Edraak changes that doesn't fall into a specific
-#   application.
+# General tests for miselenous Edraak changes that doesn't fall into a specific application.
 common/djangoapps/edraak_tests
 
 # Enable the Arabic MathJax
