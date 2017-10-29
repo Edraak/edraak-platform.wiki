@@ -121,8 +121,14 @@ The current <https://www.edraak.org> consists of multiple components, the most n
  - Others: Check the [Edraak GitHub organization](https://github.com/Edraak)
 
 
-The list below is a cleaned diff with `ficus.master`<sup>(1)</sup>.
-The comments before each line or group of lines provides and overview of
+### Sooo, Why Do We Have a fork? Can't We Use edX's Version?
+This is a valid question. Mostly it is because edX doesn't support 
+modular plugins that much, and integration tests for those modules
+are tricky.
+
+The list below answers the question by highlighting the most important of the changes
+that has been done at Edraak. It is a cleaned diff with `ficus.master`<sup>(1)</sup>.
+The comments before each line (or group of lines) provides and overview of
 the changes.
 
 ```#!bash
