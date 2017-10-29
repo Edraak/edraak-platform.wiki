@@ -121,7 +121,7 @@ The current <https://www.edraak.org> consists of multiple components, the most n
  - Others: Check the [Edraak GitHub organization](https://github.com/Edraak)
 
 
-### Sooo, Why Do We Have a fork? Can't We Use edX's Version?
+### Sooo, Why Do We Have a Fork? Can't We Use edX's Version?
 This is a valid question. Mostly it is because edX doesn't support 
 modular plugins that much, and integration tests for those modules
 are tricky.
